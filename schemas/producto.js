@@ -14,6 +14,11 @@ export default {
       type: 'string'
     },
     {
+      name: 'descripcion',
+      title: 'Descripcion',
+      type: 'text'
+    },
+    {
       name: 'contactUrl',
       title: 'Link de WhatsApp',
       type: 'string'
